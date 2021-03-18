@@ -17,7 +17,9 @@ For the second floor, I wanted to introduce the enemies. so I custom made an fir
 
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822242521354076160/unknown.png)
 
-I then moved onto the third floor. I wanted to use the enemies again but slightly increase the obstacle, so I used the elevator effector and let the enemy walk through it, this sent him into the air and look as tho he was able to jump around. I calibrated the feature so that it was gauranteed to keep the enemy in the patrol points.
+I then moved onto the third floor. I wanted to use the enemies again but slightly increase the obstacle, so I used the elevator effector and let the enemy walk through it, this sent him into the air and look as tho he was able to jump around. I calibrated the feature so that it was gauranteed to keep the enemy in the patrol points. 
+
+I also used a custom smoke animation to represent the elevator and it looks as though its a geyser of steam that lifts anything that walks over it.
 
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822243919475245086/unknown.png)
 
