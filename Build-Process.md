@@ -2,3 +2,6 @@ My first step was whiteboxing the level together. I used the whitebox platforms 
 
 
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822237915085275146/unknown.png)
+
+
+After I was happy enough with the shape, I then planned for my first obstacle, I knew I wanted it to let the player get comfortable with the phyics. so I made a simple platforming section. I also used the elevator effector as a way to send the player back to the start if they fell, by tilting it on its side. 
