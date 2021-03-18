@@ -8,3 +8,7 @@ After I was happy enough with the shape, I then planned for my first obstacle, I
 
  
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822240653256818708/unknown.png)
+
+I also began importing custom made assets for my background and tile pallete to decorate the level and have it make more sense for building. I also coded the dwarf to look either way depend on what direction he was moving
+
+![](https://cdn.discordapp.com/attachments/776154103058268160/822241725572579328/unknown.png)
