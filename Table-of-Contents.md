@@ -1,1 +1,1 @@
-lol
+https://github.com/JohnPHealy/signle-screen-game-xXSparkyXx570/wiki
