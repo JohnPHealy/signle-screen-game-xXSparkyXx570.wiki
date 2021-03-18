@@ -26,3 +26,7 @@ I also used a custom smoke animation to represent the elevator and it looks as t
 for the forth level, I wanted to combine the enemies and the platforming. I made a long platforming path and put the enemies underneath, so if the player fell, they would have to avoid the goblins and try again. The last jump represents the end of the level.
 
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822245859982180383/unknown.png)
+
+Once I knew that the level structure was done, I then set up the cameras to help the player look at the obstacles and help focus on the sections they were at. I left my main camera as the full view of the map and then I put camera triggers that the player to walk into and would zoom into the scene.
+
+![](https://cdn.discordapp.com/attachments/776154103058268160/822247445047279616/unknown.png)
