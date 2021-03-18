@@ -25,3 +25,4 @@ I also used a custom smoke animation to represent the elevator and it looks as t
 
 for the forth level, I wanted to combine the enemies and the platforming. I made a long platforming path and put the enemies underneath, so if the player fell, they would have to avoid the goblins and try again. The last jump represents the end of the level.
 
+![](https://cdn.discordapp.com/attachments/776154103058268160/822245859982180383/unknown.png)
