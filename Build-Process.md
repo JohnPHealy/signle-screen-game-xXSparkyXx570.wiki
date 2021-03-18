@@ -12,3 +12,7 @@ After I was happy enough with the shape, I then planned for my first obstacle, I
 I also began importing custom made assets for my background and tile pallete to decorate the level and have it make more sense for building. I also coded the dwarf to look either way depend on what direction he was moving
 
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822241725572579328/unknown.png)
+
+For the second floor, I wanted to introduce the enemies. so I custom made an fire goblin asset and implemented an enemy that would patrol between two points. I then coded so that if you player land on the goblins head, the goblin would die, but if you walked into the side of the goblin, the player would die
+
+![](https://cdn.discordapp.com/attachments/776154103058268160/822242521354076160/unknown.png)
