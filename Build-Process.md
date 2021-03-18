@@ -16,3 +16,8 @@ I also began importing custom made assets for my background and tile pallete to 
 For the second floor, I wanted to introduce the enemies. so I custom made an fire goblin asset and implemented an enemy that would patrol between two points. I then coded so that if you player land on the goblins head, the goblin would die, but if you walked into the side of the goblin, the player would die
 
 ![](https://cdn.discordapp.com/attachments/776154103058268160/822242521354076160/unknown.png)
+
+I then moved onto the third floor. I wanted to use the enemies again but slightly increase the obstacle, so I used the elevator effector and let the enemy walk through it, this sent him into the air and look as tho he was able to jump around. I calibrated the feature so that it was gauranteed to keep the enemy in the patrol points.
+
+![](https://cdn.discordapp.com/attachments/776154103058268160/822243919475245086/unknown.png)
+
