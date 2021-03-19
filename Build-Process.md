@@ -1,3 +1,9 @@
+Welcome to my game, 'Fubar the Hell Dwarf'
+
+
+
+My single screen game features a Dwarf who has been banished to hell for his sins. He must traverse through hell in order to meet with the devil and convince him to let him go by any means necessary. along the way, Fubar the Dwarf must collect toekns/coins to increase his value and power and chances to escape.
+
 My first step was whiteboxing the level together. I used the whitebox platforms to sample possible level ideas, i quickly came to like the idea of a left and right exploration type composition. I used the camera ratio to help me outline the maximum boarder. I then started to divide the outline into floors, i felt like 4 levels was enough. it didn't feel too cramped and it gave me enough options to have different obstacles.
 
 
