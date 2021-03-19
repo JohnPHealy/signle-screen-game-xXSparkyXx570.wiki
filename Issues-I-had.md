@@ -1,0 +1,1 @@
+* I had some simple issues with the first whiteboxing for how the player physics interacted with the sides of playforms.
